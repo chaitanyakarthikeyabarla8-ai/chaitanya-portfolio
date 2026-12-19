@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaitanya Karthikeya | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #151515;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #00d9ff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.home h1 span {
+    color: #00d9ff;
+}
+
+.home h2 {
+    color: #aaa;
+    font-size: 22px;
+}
+
+.home p {
+    color: #bbb;
+    max-width: 600px;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00d9ff;
+    color: #000;
+    padding: 11px 22px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.section-title {
+    color: #00d9ff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #bbb;
+    max-width: 850px;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #181818;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #292929;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #00d9ff;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #00d9ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card ul {
+    color: #bbb;
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+.card li {
+    margin-bottom: 7px;
+}
+
+.info {
+    background: #151515;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.info h3 {
+    color: #00d9ff;
+}
+
+.info p {
+    color: #bbb;
+}
+
+.contact p {
+    color: #bbb;
+    margin-bottom: 12px;
+}
+
+.contact a {
+    color: #00d9ff;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #151515;
+    color: #888;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <div class="logo">Chaitanya.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="home" id="home">
+    <h2>Hello, I'm</h2>
+    <h1>Chaitanya <span>Karthikeya</span></h1>
+    <h2>B.Sc Artificial Intelligence Student | Fresher</h2>
+
+    <p>
+        I am an enthusiastic fresher interested in Artificial Intelligence,
+        Python programming, software development and emerging technologies.
+        I enjoy learning new skills and building innovative projects.
+    </p>
+
+    <a href="#projects" class="btn">View My Projects</a>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        I am a B.Sc Artificial Intelligence graduate from Aditya Degree
+        College, Visakhapatnam. I have an interest in Python programming,
+        Artificial Intelligence, Machine Learning and Web Development.
+        I am a quick learner with problem-solving abilities and teamwork
+        skills. I am looking for an opportunity to start my career in IT
+        and improve my technical knowledge.
+    </p>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="info">
+        <h3>B.Sc Artificial Intelligence</h3>
+        <p>Aditya Degree College, Visakhapatnam</p>
+        <p>August 2023 – July 2026 | CGPA: 7.77</p>
+    </div>
+
+    <div class="info">
+        <h3>Intermediate</h3>
+        <p>Sri Chaitanya Junior College, Visakhapatnam</p>
+        <p>2021 – 2023 | 72%</p>
+    </div>
+
+    <div class="info">
+        <h3>10th Class</h3>
+        <p>St. Aloysius A.I. High School, Visakhapatnam</p>
+        <p>2020 – 2021 | 68%</p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python, Java, C, Embedded C++</p>
+        </div>
+
+        <div class="card">
+            <h3>AI & Machine Learning</h3>
+            <p>Artificial Intelligence, Machine Learning, K-Means</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, React, TypeScript, Flask, FastAPI</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Databases</h3>
+            <p>MySQL, SQLite, OpenCV, Pandas, Scikit-learn, VS Code</p>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>AI Face Recognition Attendance System</h3>
+
+            <p><b>Flagship Project | Completed</b></p>
+
+            <p>
+                Developed a real-time AI attendance system that
+                identifies registered individuals through facial
+                recognition and automatically records attendance.
+            </p>
+
+            <p><b>Technologies:</b> Python, ArcFace, InsightFace,
+            OpenCV, Flask, React, TypeScript, REST APIs.</p>
+
+            <ul>
+                <li>Implemented face recognition using InsightFace.</li>
+                <li>Built Flask REST APIs for registration and attendance.</li>
+                <li>Developed an interactive React frontend.</li>
+                <li>Used OpenCV for camera capture and image processing.</li>
+                <li>Stored attendance records using CSV files.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Customer IQ – Customer Segmentation Platform</h3>
+
+            <p>
+                Built a customer segmentation and personalized
+                analytics platform using K-Means clustering.
+            </p>
+
+            <p><b>Technologies:</b> Python, Pandas, Scikit-learn,
+            K-Means, FastAPI, SQLite, React, TypeScript, Gemini API.</p>
+
+            <ul>
+                <li>Identified customer groups using K-Means clustering.</li>
+                <li>Developed FastAPI REST APIs.</li>
+                <li>Integrated Google Gemini API for marketing recommendations.</li>
+                <li>Created a React dashboard for customer analytics.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Arduino Bluetooth RC Car</h3>
+
+            <p><b>College Robo Car Race | Participated</b></p>
+
+            <p>
+                Built a Bluetooth-controlled RC car using Arduino
+                and electronic components.
+            </p>
+
+            <p><b>Technologies:</b> Arduino Uno, Embedded C++,
+            HC-05 Bluetooth Module, L298N Motor Driver,
+            12V DC Gear Motors.</p>
+
+            <ul>
+                <li>Connected the Bluetooth module and motor driver.</li>
+                <li>Developed control firmware using Embedded C++.</li>
+                <li>Debugged motor control and signal timing issues.</li>
+                <li>Participated in actual college competition.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- Internship -->
+<section id="internship">
+    <h2 class="section-title">Internship</h2>
+
+    <div class="info">
+        <h3>TENCON – MS Azure Cloud</h3>
+        <p>Visakhapatnam</p>
+        <p>May 2025 – June 2025</p>
+    </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="info">
+        <p>• Cisco Python Essentials 1 & 2</p>
+        <p>• Mepro Pearson English</p>
+    </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="info">
+        <p>• Participated in multiple state-level Table Tennis tournaments.</p>
+        <p>• Represented at state-level competitions.</p>
+    </div>
+</section>
+
+<!-- Hackathon -->
+<section id="activities">
+    <h2 class="section-title">Hackathon / Technical Activities</h2>
+
+    <div class="info">
+        <p>
+            Interested in participating in hackathons, technical
+            activities and collaborative software development projects.
+        </p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>Let's connect and discuss opportunities!</p>
+
+    <p>
+        <b>Email:</b>
+        <a href="mailto:karthikeyachaitanya47@gmail.com">
+        karthikeyachaitanya47@gmail.com</a>
+    </p>
+
+    <p>
+        <b>LinkedIn:</b>
+        <a href="https://www.linkedin.com/in/barla-chaitanya-karthikeya-021856317/"
+        target="_blank">
+        View My LinkedIn Profile</a>
+    </p>
+
+    <p><b>Location:</b> Visakhapatnam, Andhra Pradesh</p>
+</section>
+
+<footer>
+    <p>© 2026 Chaitanya Karthikeya | Personal Portfolio</p>
+    <p>Designed with HTML and CSS</p>
+</footer>
+
+</body>
+</html>
